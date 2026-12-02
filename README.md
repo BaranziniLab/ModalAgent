@@ -1,10 +1,12 @@
-# ModalAgent
+# Modal
+
+A Biorouter extension for Modal.
 
 Retired. This extension no longer calls Modal and only reports that it is retired. Remove it.
 
 Current version: **0.2.0**
 
-> **Retired.** ModalAgent was retired on 2026-11-22 and no longer calls any service. Why: Modal ships its own command line, which the Developer extension runs with the secret guard in place, so a separate wrapper is not needed. Use instead: Use the modal command line through the Developer extension, with the gpu-compute-optimization skill.
+> **Retired.** Modal was retired on 2026-11-22 and no longer calls any service. Why: Modal ships its own command line, which the Developer extension runs with the secret guard in place, so a separate wrapper is not needed. Use instead: Use the modal command line through the Developer extension, with the gpu-compute-optimization skill.
 
 This is the final release of a retired Biorouter extension. It replaces every
 earlier tool with one, `modal_status`, which shows the notice above. It holds no
@@ -13,7 +15,7 @@ Biorouter once you no longer need the notice.
 
 ## Tools
 
-- `modal_status`: shows why ModalAgent was retired and what to use instead. It calls no service.
+- `modal_status`: shows why Modal was retired and what to use instead. It calls no service.
 
 ## Bundled skills
 
